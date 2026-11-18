@@ -1,0 +1,26 @@
+.stat {
+  background: var(--surface);
+  padding: 14px 16px;
+  min-width: 0;
+}
+
+.stat .label {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.stat .value {
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin-top: 2px;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.stat .value.attn {
+  color: var(--warn);
+}

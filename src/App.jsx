@@ -24,6 +24,7 @@ import GimnasioApp from "./gimnasio/App";
 import AlquilerDeCanchas from "./AlquilerDeCanchas/AlquilerDeCanchas";
 import Entradas from './Entradas/Entradas';
 import Tienda from './Tienda/Tienda';
+import Inventario from './Inventario/Inventario';
 
 /* CÓDIGOS DE VEHÍCULOS */
 import VentoLanding from "./concesionaria/detalles-de-vehiculos/VentoLanding/VentoLanding";
@@ -191,6 +192,22 @@ const PROYECTOS = [
     etiquetas: ["ventas", "Administración"],
     to: "/tienda",
   },
+
+  
+  {
+    id: "Inventario",
+    img: "img-inventario",
+    titulo: "SISTEMA DE CONTROL DE STOCK & INVENTARIO",
+    resumen:
+      "La solución completa para gestionar tus artículos y depósitos en tiempo real.",
+    puntos: [
+      "Gestión ágil de artículos, stock mínimo y alertas de reposición",
+      "Control detallado de categorías, precios y valorización del stock",
+      "Registro rápido de ingresos, egresos y movimientos en tiempo real",
+    ],
+    etiquetas: ["Inventario de stock", "Administración"],
+    to: "/Inventario",
+  },
 ];
 
 function Proyecto({ p }) {
@@ -299,6 +316,7 @@ function App() {
           <Route path="/AlquilerDeCanchas/*" element={<AlquilerDeCanchas />} />
           <Route path="/entradas/*" element={<Entradas />} />
           <Route path="/tienda/*" element={<Tienda />} />
+          <Route path="/Inventario/*" element={<Inventario />} />
         </Routes>
       </Router>
     </RadioProvider>

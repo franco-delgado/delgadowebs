@@ -1,0 +1,16 @@
+export const SEED = [
+  { id: 's1',  sku: 'ART-001', name: 'Yerba mate 1 kg',          cat: 'Almacén',  price: 6800, qty: 24, min: 10 },
+  { id: 's2',  sku: 'ART-002', name: 'Fideos tallarines 500 g',  cat: 'Almacén',  price: 1900, qty: 48, min: 20 },
+  { id: 's3',  sku: 'ART-003', name: 'Aceite de girasol 900 ml', cat: 'Almacén',  price: 3400, qty: 9,  min: 12 },
+  { id: 's4',  sku: 'ART-004', name: 'Arroz largo fino 1 kg',    cat: 'Almacén',  price: 2300, qty: 31, min: 15 },
+  { id: 's5',  sku: 'ART-005', name: 'Azúcar 1 kg',              cat: 'Almacén',  price: 1700, qty: 0,  min: 15 },
+  { id: 's6',  sku: 'ART-006', name: 'Café molido 250 g',        cat: 'Almacén',  price: 5900, qty: 14, min: 8 },
+  { id: 's7',  sku: 'ART-007', name: 'Gaseosa cola 2,25 L',      cat: 'Bebidas',  price: 3900, qty: 36, min: 18 },
+  { id: 's8',  sku: 'ART-008', name: 'Agua mineral 2 L',         cat: 'Bebidas',  price: 1500, qty: 60, min: 24 },
+  { id: 's9',  sku: 'ART-009', name: 'Jugo de naranja 1 L',      cat: 'Bebidas',  price: 2100, qty: 7,  min: 12 },
+  { id: 's10', sku: 'ART-010', name: 'Leche entera 1 L',         cat: 'Lácteos',  price: 1800, qty: 40, min: 20 },
+  { id: 's11', sku: 'ART-011', name: 'Queso cremoso 1 kg',       cat: 'Lácteos',  price: 9800, qty: 5,  min: 6 },
+  { id: 's12', sku: 'ART-012', name: 'Detergente 750 ml',        cat: 'Limpieza', price: 2700, qty: 18, min: 10 },
+  { id: 's13', sku: 'ART-013', name: 'Papel higiénico x4',       cat: 'Limpieza', price: 3600, qty: 22, min: 12 },
+  { id: 's14', sku: 'ART-014', name: 'Jabón de tocador x3',      cat: 'Higiene',  price: 2400, qty: 16, min: 8 },
+];

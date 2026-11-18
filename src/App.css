@@ -279,6 +279,9 @@ h2 {
 .img-tienda{
   background-image: url(../public/img-tienda.jpg);
 }
+.img-inventario{
+  background-image: url(../public/img-inventario.jpg);
+}
 
 /* CONTACTO */
 .contacto {
