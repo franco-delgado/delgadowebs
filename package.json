@@ -12,6 +12,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@imgly/background-removal": "^1.7.0",
     "@supabase/supabase-js": "^2.112.4",
     "firebase": "^12.17.1",
     "lucide-react": "^1.31.0",

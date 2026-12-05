@@ -1,9 +1,5 @@
 @import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600&display=swap");
 
-/* ==========================================================
-   GLOBALES HEREDADOS (se mantienen para no alterar las demás
-   páginas de la app: hotel, clínica, radio, etc.)
-   ========================================================== */
 body {
   background: #0a0c1a;
   margin: 0;
@@ -246,6 +242,9 @@ h2 {
 }
 
 /* IMÁGENES DE CADA PROYECTO */
+.img-probador{
+  background-image: url("../src/assets/probador.png");
+}
 .img-entradas{
   background-image: url("../src/assets/img-teatro.png");
 }

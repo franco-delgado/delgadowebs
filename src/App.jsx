@@ -8,6 +8,7 @@ import {
 
 import CategoryPage from "./Radio/pages/CategoryPage/CategoryPage.jsx";
 import { RadioProvider } from "./Radio/context/RadioContext";
+import ProbadorVirtual from "./probador-virtual/App.jsx"
 import Hotel from "./hotel/hotel";
 import Room from "./hotel/room/Room";
 import Single from "./hotel/room/single/Single";
@@ -26,6 +27,7 @@ import Entradas from './Entradas/Entradas';
 import Tienda from './Tienda/Tienda';
 import Inventario from './Inventario/Inventario';
 
+
 /* CÓDIGOS DE VEHÍCULOS */
 import VentoLanding from "./concesionaria/detalles-de-vehiculos/VentoLanding/VentoLanding";
 import "./App.css";
@@ -37,6 +39,19 @@ const EMAIL = "delgadofranco992@gmail.com";
    - `to` es una ruta interna; `href` es un link externo.
    - `img` es la clase de imagen definida en App.css (img-hotel, etc.). */
 const PROYECTOS = [
+  {
+    id: "probador-virtual",
+    img: "img-probador",
+    titulo: "Probador virtual y guía de talles inteligente",
+    resumen:
+      "Probá prendas de forma visual y calculá si el talle te va bien antes de comprar, reduciendo dudas y cambios.",
+    puntos: [
+      "Carga de fotos, altura y medidas con cálculo estimado de talle y holgura",
+      "Previsualización sobre la foto ajustando tamaño, posición y recorte de fondo",
+      "Vista 3D interactiva para girar y revisar el conjunto desde distintos ángulos",
+    ],
+    etiquetas: ["Moda", "Probador virtual"],
+    to: "/probador-virtual",},
   {
     id: "hotel",
     img: "img-hotel",
@@ -297,6 +312,7 @@ function App() {
       <Router>
         <Routes>
           <Route path="/" element={<Inicio />} />
+          <Route path="/probador-virtual/*" element={<ProbadorVirtual />} />
           <Route path="/hotel" element={<Hotel />} />
           <Route path="/room" element={<Room />} />
           <Route path="/single" element={<Single />} />
